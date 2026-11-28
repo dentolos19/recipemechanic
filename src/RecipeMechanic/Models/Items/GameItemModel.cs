@@ -1,4 +1,4 @@
-﻿namespace RecipeMechanic.Models;
+namespace RecipeMechanic.Models;
 
 public class GameItemModel
 {

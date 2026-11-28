@@ -1,4 +1,4 @@
-﻿using System.Windows;
+using System.Windows;
 using RecipeMechanic.Core;
 using RecipeMechanic.Views;
 

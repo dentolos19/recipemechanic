@@ -1,16 +1,14 @@
-# IDE configurations
-.vs/
-.idea/
-
-# Output files
-[Bb]in/
-[Oo]bj/
-
-# User-specific files
 *.user
-*.suo
-
-# Miscellaneous files
 .DS_Store
+.env*
+.idea/
+.playwright-cli/
+.tmp/
+.vs/
 Desktop.ini
 Thumbs.db
+bin/
+obj/
+
+!.env*.template
+!.gitkeep
